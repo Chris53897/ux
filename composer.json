@@ -2,7 +2,7 @@
     "name": "symfony/ux",
     "license": "MIT",
     "keywords": [
-        "dev"
+        "dev", "test"
     ],
     "minimum-stability": "dev",
     "require-dev": {
